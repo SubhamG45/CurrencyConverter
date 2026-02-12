@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Main card */
+.container{
+    width:100%;
+    max-width:420px;
+    background:#ffffff;
+    padding:28px 26px;
+    border-radius:16px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Title */
+.container h2{
+    text-align:center;
+    margin-bottom:22px;
+    color:#1f2933;
+    font-weight:600;
+}
+
+/* Amount block */
+.amount p,
+.from p{
+    font-size:14px;
+    margin-bottom:6px;
+    color:#4b5563;
+}
+
+/* Inputs */
+.amount input{
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    outline:none;
+    font-size:15px;
+}
+
+.amount input:focus{
+    border-color:#2563eb;
+}
+
+/* Dropdown area */
+.dropdown{
+    margin-top:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+}
+
+/* From / To box */
+.from{
+    flex:1;
+}
+
+/* Select container */
+.select-container{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:6px 10px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+}
+
+/* Flag */
+.select-container img{
+    width:28px;
+    height:28px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+/* Select */
+.select-container select{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:14px;
+    background:transparent;
+    cursor:pointer;
+}
+
+/* Swap icon */
+.dropdown i{
+    font-size:18px;
+    color:#2563eb;
+    padding:10px;
+    border-radius:50%;
+    background:#e0e7ff;
+    cursor:pointer;
+    transition:0.2s ease;
+}
+
+.dropdown i:hover{
+    transform:rotate(180deg);
+}
+
+/* Message */
+.msg{
+    margin:18px 0 16px;
+    text-align:center;
+    font-size:15px;
+    color:#111827;
+    font-weight:500;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px 0;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.2s ease;
+}
+
+button:hover{
+    transform:translateY(2px);
+    box-shadow:0 10px 20px rgba(37,99,235,0.35);
+}
